@@ -1,0 +1,47 @@
+body {
+     font-family: 'trebuchet MS', sans-serif;
+     background-color: #8BC8
+     margin: 0;
+     padding: 0;
+}
+    h1 {
+        taxt-align: center;
+        color: #938996
+        margin-top: 20px
+    }
+      p {
+        margin: 10px 30px;
+        color: #F5EABC
+        line-height: 1.6;
+      }
+       .center {
+        text-align: center;
+        font-weight: bold;
+       }
+        ul {
+            magin: 20px 50px;
+            color: #D57080
+        }
+         .form-section {
+            beckground-color: #D8E4F3
+            padding: 20px
+            margin: 30px
+            border-radius: 10px
+         }
+          input [type="text"], input [ type="email"] {
+            width: 80%;
+            padding: 15px
+            margin: 10px 0;
+            border: 1px solid #ccc
+            border-radius: 5px
+          }
+           input [type="submit"] {
+            beckground-color: #004080
+            color: white
+            padding: 10px 20px
+            border: none;
+            border-radius: 5px
+        } 
+          input [type="submit"] :hover {
+            background-color: #0066cc;
+          }
